@@ -1,2 +1,2 @@
 # rolling
-My personal endless archive.
+別世界へジャンプ
