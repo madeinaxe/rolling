@@ -1,0 +1,13 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "rolling_archive",
+    "description": "",
+    "home_page_url": "https://madeinaxe.github.io/rolling",
+    "feed_url": "https://madeinaxe.github.io/rolling/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "madeinaxe"
+    },
+    "items": [
+    ]
+}

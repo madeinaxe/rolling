@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>rolling_archive</title>
+    <link href="https://madeinaxe.github.io/rolling/feed.xml" rel="self" />
+    <link href="https://madeinaxe.github.io/rolling" />
+    <updated>1970-01-01T09:00:00+09:00</updated>
+    <author>
+        <name>madeinaxe</name>
+    </author>
+    <id>https://madeinaxe.github.io/rolling</id>
+
+</feed>
